@@ -25,12 +25,13 @@ The results inform treatment choices for patients with rare CFTR mutations.
 
 ### 🤝 Lab contributions
 
-**[CFTR-SCAN](https://github.com/vergani-lab-ucl/cftr-scan)**, Vergani Lab, UCL *(co-author on the associated paper)*
+**[CFTR-SCAN](https://github.com/vergani-lab-ucl/cftr-scan)**, Vergani Lab, UCL *(**first co-author** on the associated paper)*
 
-CFTR-SCAN is a single-cell pipeline for the mCherry-YFP-CFTR assay, built by the lab over several years. My contributions:
-- **Assay-quality analysis:** SSMD and Z′-factor optimisation to define membrane zones and red-fluorescence thresholds
-- **Standard Cellpose version** of the pipeline, built as a fallback when the custom-trained model underperformed
-- **HPC cluster deployment**, which I set up end to end
+A single-cell image analysis pipeline for the mCherry-YFP-CFTR assay. My work on it:
+- **Assay-quality optimisation:** used SSMD and Z′-factor to define the membrane zones and red-fluorescence thresholds the pipeline uses.
+- **Custom Cellpose segmentation:** built the pipeline's Cellpose segmentation, including a standard-model fallback for reliable results across datasets.
+- **HPC deployment:** set up and ran the pipeline end to end on UCL's HPC cluster.
+- **Figures and analysis:** produced the figure and analysis packages for three follow-up studies (ion-channel modulators, pH sensing, kinase signalling).
 
 ### 🧰 Skills
 
